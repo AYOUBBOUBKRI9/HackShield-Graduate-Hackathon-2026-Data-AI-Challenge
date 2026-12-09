@@ -1,0 +1,29 @@
+{
+    "evaluation_type": "synthetic_perturbation_benchmark",
+    "total_cases": 12,
+    "passed_cases": 12,
+    "failed_cases": 0,
+    "scenario_pass_rate": 1.0,
+    "successful_executions": 12,
+    "decision_constraint_pass_rate": 1.0,
+    "routing_constraint_pass_rate": 1.0,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "confusion_matrix": [
+        [
+            11,
+            0
+        ],
+        [
+            0,
+            1
+        ]
+    ],
+    "citation_validity": 1.0,
+    "schema_validity": 1.0,
+    "automation_rate": 0.25,
+    "human_review_rate": 0.75,
+    "average_latency_seconds": 0.24580833333333338,
+    "p95_latency_seconds": 1.2227999999999983
+}

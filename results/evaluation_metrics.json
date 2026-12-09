@@ -1,0 +1,29 @@
+{
+    "evaluation_type": "development_benchmark",
+    "total_cases": 4,
+    "successful_cases": 4,
+    "failed_cases": 0,
+    "decision_accuracy": 1.0,
+    "routing_accuracy": 1.0,
+    "fraud_accuracy": 1.0,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "confusion_matrix": [
+        [
+            3,
+            0
+        ],
+        [
+            0,
+            1
+        ]
+    ],
+    "automation_rate": 0.5,
+    "human_review_rate": 0.5,
+    "citation_validity": 1.0,
+    "schema_validity": 1.0,
+    "average_latency_seconds": 0.026875000000000003,
+    "p95_latency_seconds": 0.03552,
+    "total_agent_errors": 0
+}

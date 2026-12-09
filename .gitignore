@@ -11,3 +11,20 @@ participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+
+.cache/
+
+# FinTwin AI - Security
+.streamlit/secrets.toml
+results/audit_log.jsonl
+results/decision-letter.pdf
+uploads/
+data/uploads/
+temp/
+!.env.example
+
+.cache_backup/

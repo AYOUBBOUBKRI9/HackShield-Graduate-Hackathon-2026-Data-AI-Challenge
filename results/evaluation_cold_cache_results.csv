@@ -1,0 +1,5 @@
+claim_id,expected_decision,expected_route,expected_fraud,predicted_decision,predicted_route,predicted_fraud,fraud_score,confidence,eligible_amount_eur,needs_human_review,decision_correct,route_correct,citation_count,valid_citation_count,schema_valid,evidence_count,latency_seconds,agent_errors,status
+CLM-SYN-001,covered,automatic,0,covered,automatic,0,0.0,0.9,1550.0,False,True,True,9,9,True,17,2.3971,0,success
+CLM-SYN-002,undetermined,human_review,0,undetermined,human_review,0,0.0,0.6,,True,True,True,6,6,True,13,2.2797,0,success
+CLM-SYN-003,undetermined,fraud_review,1,undetermined,fraud_review,1,0.85,0.6,,True,True,True,10,10,True,17,0.0376,0,success
+CLM-SYN-004,not_covered,automatic,0,not_covered,automatic,0,0.0,0.9,0.0,False,True,True,8,8,True,16,0.0037,0,success

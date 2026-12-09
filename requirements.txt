@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+streamlit
+pydantic
+pandas
+numpy
+scikit-learn
+pymupdf
+pillow
+pytest
+python-dotenv
+python-multipart
+plotly
+httpx
+jsonschema
+google-genai
+reportlab

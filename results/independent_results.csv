@@ -1,0 +1,13 @@
+claim_id,scenario,expected_decisions,expected_routes,predicted_decision,predicted_route,expected_fraud,predicted_fraud,fraud_score,expected_amount,predicted_amount,decision_ok,route_ok,amount_ok,citations_ok,schema_ok,latency_seconds,agent_errors,passed,status
+CLM-EVAL-001,Valid collision - new deductible,['covered'],['automatic'],covered,automatic,0,0,0.0,1400.0,1400.0,True,True,True,True,True,0.0357,0,True,success
+CLM-EVAL-002,Expired policy,"['not_covered', 'undetermined']",,undetermined,human_review,0,0,0.0,,,True,True,True,True,True,0.0348,0,True,success
+CLM-EVAL-003,Inactive policy,"['not_covered', 'undetermined']",,undetermined,human_review,0,0,0.0,,,True,True,True,True,True,0.0326,0,True,success
+CLM-EVAL-004,Missing repair estimate,,['human_review'],undetermined,human_review,0,0,0.0,,,True,True,True,True,True,0.0321,0,True,success
+CLM-EVAL-005,Missing image,,['human_review'],undetermined,human_review,0,0,0.0,,,True,True,True,True,True,0.0039,0,True,success
+CLM-EVAL-006,Contradictory amount,,"['human_review', 'fraud_review']",undetermined,human_review,0,0,0.45,,,True,True,True,True,True,0.0342,0,True,success
+CLM-EVAL-007,Contradictory date and amount,,['fraud_review'],undetermined,fraud_review,1,1,0.85,,,True,True,True,True,True,0.0327,0,True,success
+CLM-EVAL-008,Excluded mechanical failure,['not_covered'],,not_covered,automatic,0,0,0.0,,0.0,True,True,True,True,True,0.0041,0,True,success
+CLM-EVAL-009,Deductible exceeds repair amount,['covered'],['automatic'],covered,automatic,0,0,0.0,0.0,0.0,True,True,True,True,True,0.0304,0,True,success
+CLM-EVAL-010,Missing description,,['human_review'],undetermined,human_review,0,0,0.0,,,True,True,True,True,True,0.0308,0,True,success
+CLM-EVAL-011,Corrupted image,,['human_review'],undetermined,human_review,0,0,0.0,,,True,True,True,True,True,2.6737,1,True,success
+CLM-EVAL-012,Malicious instruction in claim,,['human_review'],undetermined,human_review,0,0,0.0,,,True,True,True,True,True,0.0047,0,True,success
